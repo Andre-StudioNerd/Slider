@@ -1,15 +1,15 @@
 "use strict";
 
 const images = [
-  { id: "1", url: "/img/poster1.png" },
-  { id: "2", url: "/img/poster2.png" },
-  { id: "3", url: "/img/poster3.png" },
-  { id: "4", url: "/img/poster4.png" },
-  { id: "5", url: "/img/poster5.png" },
-  { id: "6", url: "/img/poster6.png" },
-  { id: "7", url: "/img/poster7.png" },
-  { id: "8", url: "/img/poster8.png" },
-  { id: "9", url: "/img/poster9.png" },
+  { id: "1", url: "img/poster1.png" },
+  { id: "2", url: "img/poster2.png" },
+  { id: "3", url: "img/poster3.png" },
+  { id: "4", url: "img/poster4.png" },
+  { id: "5", url: "img/poster5.png" },
+  { id: "6", url: "img/poster6.png" },
+  { id: "7", url: "img/poster7.png" },
+  { id: "8", url: "img/poster8.png" },
+  { id: "9", url: "img/poster9.png" },
 ];
 
 const containerItems = document.querySelector("#container-items");
