@@ -25,7 +25,7 @@ const loadImages = (images, container) => {
   images.forEach((image) => {
     container.innerHTML += `
             <div class='item' data-number=${image.id}>
-                <img src='${image.url}'
+                <img src='${image.url}' alt='Poster'
             </div>
         `;
   });
